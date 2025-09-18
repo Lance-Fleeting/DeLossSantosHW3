@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <Title>Lance De los Santos the Company: Membership Form</Title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="/membership" method="post">
+        <fieldset>
+            <legend>Membership tier:</legend>
+        
+            <div>
+                <input type="radio" name="membershipTier" value="clubMember" id="clubMember">
+                <label for="clubMember">Club Member Subscription</label>
+            </div>
+
+            <div>
+                <input type="radio" name="membershipTier" value="clubPatron" id="clubPatron">
+                <label for="clubPatron">Club Patron Subscription</label>
+            </div>
+
+            <div>
+                <input type="radio" name="membershipTier" value="clubExecutive" id="clubExecutive">
+                <label for="clubExecutive">Club Executive Subscription</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>How did you hear about us</legend>
+            <select id="referral" name="referral[]" size="4" multiple>
+                <option value="Webpage">Webpage</option>
+                <option value="Flyer">Flyer</option>
+                <option value="storeEmployee">Store Employee</option>
+                <option value="etc.">etc.</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>What're your outdoor activities</legend>
+    
+            <input type="checkbox" id="camping" name="activities[]" value="camping">
+            <label for="camping">Camping</label>
+
+            <input type="checkbox" id="hiking" name="activities[]" value="hiking">
+            <label for="hiking">Hiking</label>
+
+            <input type="checkbox" id="backpacking" name="activities[]" value="backpacking">
+            <label for="backpacking">Backpacking</label>
+
+            <input type="checkbox" id="trailRunning" name="activities[]" value="trailRunning">
+            <label for="trailRunning">Trail Running</label>
+
+            <input type="checkbox" id="climbing" name="activities[]" value="climbing">
+            <label for="climbing">Climbing</label>
+        </fieldset>
+
+        <p>
+            <label for="userName">Username:</label>
+            <input type="text" id="userName" name="userName" placeholder="Enter Your Username here:">
+        </p>
+    
+        <p>
+            <label for="password">Password:</label>
+            <input type="password" name="secret" id="password" size="10" maxlength="10">
+        </p>
+
+        <p>
+            <label for="birthDate">Date of Birth:</label>
+            <input type="date" id="birthDate" name="birthDate" required>
+        </p>
+
+        <input type="submit">
+    </form>
+
+    <footer>
+        <h4>External links</h4>
+            <a href="style.css">External CSS page</a>
+            <a href="index.html">Introductory page</a>
+    </footer>
+</body>
+</html>
+
